@@ -1,6 +1,3 @@
-إليك النسخة المحسّنة والمنسقة من ملف `README.md`، حيث قمت بتنظيم المسافات، إضافة الرموز التعبيرية (Emojis) لجعله أكثر جاذبية، وتصحيح رابط الـ Clone ليتطابق مع مسار مستودعك الحالي:
-
-```markdown
 # 🛒 AmazonEcommerce Clone
 
 A modern, responsive eCommerce web application built with **React** and **Tailwind CSS**. This project fetches real-time product data using the [FakeStore API](https://fakestoreapi.com/) and features a complete shopping experience from browsing to checkout, inspired closely by the layout and design palette of Amazon.
@@ -83,12 +80,3 @@ Product data is actively sourced from the [FakeStore API](https://fakestoreapi.c
 * `GET /products` - Fetch list of all products.
 * `GET /products?limit=8` - Fetch featured items for the Home page.
 * `GET /products/:id` - Fetch details for a specific product.
-
-```
-
-**خطوات التنفيذ:**
-* انسخ الكود أعلاه بالكامل.
-* قم بلصقه داخل محرر النصوص في تبويب **Edit** المفتوح أمامك في GitHub.
-* اضغط على الزر الأخضر **Commit changes...** لحفظ التعديلات.
-
-```
